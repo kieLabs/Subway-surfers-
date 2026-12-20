@@ -20,8 +20,9 @@ npm run lint
 npm run build
 ```
 
-The Next.js configuration creates the static site in `out/`. A GitHub Actions
-workflow publishes it to GitHub Pages at
+The Next.js configuration creates the static site in `out/`. Its `postbuild`
+step also syncs the export files into the repository root, which the existing
+GitHub Pages publisher serves. The site is published at
 [kielabs.github.io/Subway-surfers-](https://kielabs.github.io/Subway-surfers-/)
 after each push to `main`.
 
